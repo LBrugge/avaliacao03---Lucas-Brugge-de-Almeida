@@ -1,4 +1,8 @@
 A memória do computador é o componente responsável por armazenar dados e instruções. 
 Ela divide-se em categorias principais: Memória Principal (volátil e de alta velocidade) 
 para processamento imediato, e Memória Secundária (persistente e de grande capacidade) 
-para armazenamento a longo prazo
+para armazenamento a longo prazo.
+
+Além dessas duas, existe a Memória Terciária, que exige um dispositivo mecânico para 
+ler e escrever dados fora do sistema principal (como robôs que carregam fitas magnéticas para backups 
+em grandes servidores).

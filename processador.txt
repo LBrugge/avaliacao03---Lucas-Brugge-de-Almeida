@@ -1,3 +1,8 @@
 O processador (ou CPU) é o "cérebro" de um dispositivo. 
 Sua função é receber dados, decodificar instruções e realizar operações lógicas e matemáticas. 
 Ele dita a velocidade com que o sistema inicia programas, abre abas e executa tarefas.
+
+CPU (do inglês Central Processing Unit, ou Unidade Central de Processamento) é o principal 
+componente de hardware de um computador, frequentemente chamado de "cérebro" da máquina. 
+Sua função é interpretar, processar e executar todas as instruções e cálculos de programas, 
+transformando a entrada de dados em informações úteis.
